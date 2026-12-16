@@ -1,0 +1,45 @@
+services:
+  pivotal-connector-nestjs-wallet1:
+    networks:
+      - mojaloop-net
+    image: neomonicon/pivotal-connector-nestjs:local
+    container_name: pivotal-connector-nestjs-wallet1
+    restart: on-failure
+    environment:
+      CONNECTOR_ID: "wallet1"
+      CONNECTOR_SUPPORTED_CURRENCIES: "USD"
+      CONNECTOR_ILP_SECRET: "wallet1-ilp-secret"
+      NATS_URL: "nats://nats:4222"
+      FSPIOP_STREAM_NAME: "PIVOTAL_FSPIOP"
+      FSPIOP_PARTIES_URL: "http://account-lookup-service:4002"
+      FSPIOP_QUOTES_URL: "http://quoting-service:3002"
+      FSPIOP_TRANSFERS_URL: "http://ml-api-adapter:3000"
+      FSPIOP_SWITCH_ID: "hub"
+      REDIS_URL: "redis://redis:6379"
+      BACKEND_API_URL: "http://wallet1-demowallet:8081"
+      BACKEND_API_FEE_PERCENTAGE: "1"
+
+  pivotal-connector-nestjs-wallet2:
+    networks:
+      - mojaloop-net
+    image: neomonicon/pivotal-connector-nestjs:local
+    container_name: pivotal-connector-nestjs-wallet2
+    restart: on-failure
+    environment:
+      CONNECTOR_ID: "wallet2"
+      CONNECTOR_SUPPORTED_CURRENCIES: "USD"
+      CONNECTOR_ILP_SECRET: "wallet2-ilp-secret"
+      NATS_URL: "nats://nats:4222"
+      FSPIOP_STREAM_NAME: "PIVOTAL_FSPIOP"
+      FSPIOP_PARTIES_URL: "http://account-lookup-service:4002"
+      FSPIOP_QUOTES_URL: "http://quoting-service:3002"
+      FSPIOP_TRANSFERS_URL: "http://ml-api-adapter:3000"
+      FSPIOP_SWITCH_ID: "hub"
+      REDIS_URL: "redis://redis:6379"
+      BACKEND_API_URL: "http://wallet2-demowallet:8081"
+      BACKEND_API_FEE_PERCENTAGE: "1"
+
+networks:
+  mojaloop-net:
+    external: true
+    name: mojaloop-net

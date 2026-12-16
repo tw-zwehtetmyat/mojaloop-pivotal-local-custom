@@ -1,0 +1,3019 @@
+{
+	"info": {
+		"_postman_id": "3b869900-0722-478c-9dd4-b06dfdc48864",
+		"name": "MOJ",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6951553",
+		"_collection_link": "https://gold-station-53399.postman.co/workspace/ThitsaWorks~ffe341b7-2045-4619-a662-12471346412f/collection/6951553-3b869900-0722-478c-9dd4-b06dfdc48864?action=share&source=collection_link&creator=6951553"
+	},
+	"item": [
+		{
+			"name": "Onboard",
+			"item": [
+				{
+					"name": "Add participant",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"payeefsp\",\n    \"currency\": \"LRD\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:64760/participants",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "64760",
+							"path": [
+								"participants"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"name\":\"payerfsp\",\"currency\":\"EUR\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "initialPositionAndLimits",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"currency\": \"LRD\",\n    \"limit\": {\n        \"type\": \"NET_DEBIT_CAP\",\n        \"value\": 100000\n    },\n    \"initialPosition\": 0\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:64760/participants/payeefsp/initialPositionAndLimits",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "64760",
+							"path": [
+								"participants",
+								"payeefsp",
+								"initialPositionAndLimits"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/initialPositionAndLimits' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"currency\":\"EUR\",\"limit\":{\"type\":\"NET_DEBIT_CAP\",\"value\":10000},\"initialPosition\":0}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "Get fsp Accounts",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:64760/participants/payeefsp/accounts",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "64760",
+							"path": [
+								"participants",
+								"payeefsp",
+								"accounts"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/accounts' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "OracleOnboarding",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/vnd.interoperability.participants+json;version=1.0"
+							},
+							{
+								"key": "accept",
+								"value": "application/vnd.interoperability.participants+json;version=1"
+							},
+							{
+								"key": "date",
+								"value": "Tue, 19 Nov 2024 07:57:15 GMT"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"oracleIdType\": \"BUSINESS\",\n    \"endpoint\": {\n        \"value\": \"http://mfi-account-oracle:3000\",\n        \"endpointType\": \"URL\"\n    },\n    \"currency\": \"EUR\",\n    \"isDefault\": true\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:56685/oracles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "56685",
+							"path": [
+								"oracles"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-account-lookup-service-admin/oracles' -H 'content-type: application/vnd.interoperability.participants+json;version=1.0' -H 'accept: application/vnd.interoperability.participants+json;version=1' -H 'date: Tue, 19 Nov 2024 07:57:15 GMT' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"oracleIdType\":\"BUSINESS\",\"endpoint\":{\"value\":\"http://moja-simulator/oracle\",\"endpointType\":\"URL\"},\"currency\":\"EUR\",\"isDefault\":true}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "fund Deposit",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"transferId\": \"2086492e-d968-43a9-84b5-b50b426669bd\",\n    \"externalReference\": \"nothing\",\n    \"action\": \"recordFundsIn\",\n    \"reason\": \"Intitial deposit\",\n    \"amount\": {\n        \"amount\": \"500000\",\n        \"currency\": \"LRD\"\n    },\n    \"extensionList\": {\n        \"extension\": [\n            {\n                \"key\": \"string\",\n                \"value\": \"string\"\n            }\n        ]\n    }\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:64760/participants/payeefsp/accounts/32",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "64760",
+							"path": [
+								"participants",
+								"payeefsp",
+								"accounts",
+								"32"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/accounts/10' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"transferId\":\"2086492e-d968-43a9-84b5-b50b426669ba\",\"externalReference\":\"string\",\"action\":\"recordFundsIn\",\"reason\":\"string\",\"amount\":{\"amount\":\"5000\",\"currency\":\"USD\"},\"extensionList\":{\"extension\":[{\"key\":\"string\",\"value\":\"string\"}]}}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_AUTHORIZATIONS",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_AUTHORIZATIONS\",\n    \"value\": \"http://moja-sim-payerfsp-scheme-adapter:4000\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payerfsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payerfsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_AUTHORIZATIONS\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_PUT_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_PUT_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_PUT_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{requestId}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{requestId}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{requestId}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_BATCH_PUT_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{requestId}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_GET",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_GET\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_GET\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_PUT_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "fspiop-source",
+								"value": "NOT_APPLICABLE"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_PUT_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'fspiop-source: NOT_APPLICABLE' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_PUT_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_QUOTES",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"type\":\"FSPIOP_CALLBACK_URL_QUOTES\",\"value\":\"http://moja-sim-payeefsp-scheme-adapter:4000\"}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_QUOTES\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_TRX_REQ_SERVICE",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_TRX_REQ_SERVICE\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_TRX_REQ_SERVICE\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_TRANSFER_POST",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_TRANSFER_POST\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/transfers\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_TRANSFER_POST\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/transfers\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_TRANSFER_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_TRANSFER_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/transfers/{{transferId}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_TRANSFER_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/transfers/{{transferId}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_TRANSFER_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_TRANSFER_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/transfers/{{transferId}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_TRANSFER_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/transfers/{{transferId}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_BULK_TRANSFER_POST",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_BULK_TRANSFER_POST\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/bulkTransfers\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_BULK_TRANSFER_POST\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/bulkTransfers\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_BULK_TRANSFER_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_BULK_TRANSFER_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/bulkTransfers/{{id}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_BULK_TRANSFER_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/bulkTransfers/{{id}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_BULK_TRANSFER_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_BULK_TRANSFER_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/bulkTransfers/{{id}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_BULK_TRANSFER_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/bulkTransfers/{{id}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_PUT_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}/error\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_DELETE",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_DELETE\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTICIPANT_SUB_ID_DELETE\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/participants/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_GET",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_GET\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_GET\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}\"}' --compressed"
+					},
+					"response": []
+				},
+				{
+					"name": "FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT_ERROR",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "application/json"
+							},
+							{
+								"key": "traceparent",
+								"value": "00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00"
+							},
+							{
+								"key": "user-agent",
+								"value": "axios/1.6.7"
+							},
+							{
+								"key": "accept-encoding",
+								"value": "gzip, compress, deflate, br"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT_ERROR\",\n    \"value\": \"http://moja-sim-payeefsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}/error\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{central_ledger_service_host}}/participants/payeefsp/endpoints",
+							"host": [
+								"{{central_ledger_service_host}}"
+							],
+							"path": [
+								"participants",
+								"payeefsp",
+								"endpoints"
+							]
+						},
+						"description": "Generated from cURL: curl 'http://moja-centralledger-service/participants/payerfsp/endpoints' -H 'content-type: application/json' -H 'traceparent: 00-aabbcc977a176c02a424b1dcccf3411d-0123456789abcdef0-00' -H 'user-agent: axios/1.6.7' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"type\":\"FSPIOP_CALLBACK_URL_PARTIES_SUB_ID_PUT_ERROR\",\"value\":\"http://moja-sim-payerfsp-scheme-adapter:4000/parties/{{partyIdType}}/{{partyIdentifier}}/{{partySubIdOrType}}/error\"}' --compressed"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Oracle",
+			"item": [
+				{
+					"name": "Register Oracle",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "date",
+								"value": "Mon, 28 Apr 2025 07:38:53 GMT"
+							},
+							{
+								"key": "content-type",
+								"value": "application/vnd.interoperability.participants+json;version=1.1"
+							},
+							{
+								"key": "accept",
+								"value": "application/vnd.interoperability.participants+json;version=1.1"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"oracleIdType\": \"MSISDN\",\n  \"endpoint\": {\n    \"value\": \"string\",\n    \"endpointType\": \"URL\"\n  },\n  \"currency\": \"LRD\",\n  \"isDefault\": true\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:50662/oracles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "50662",
+							"path": [
+								"oracles"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'http://localhost:50662/oracles' \\\n--header 'date: Mon, 28 Apr 2025 07:38:53 GMT' \\\n--header 'content-type: application/vnd.interoperability.participants+json;version=1.1' \\\n--header 'accept: application/vnd.interoperability.participants+json;version=1.1'"
+					},
+					"response": []
+				},
+				{
+					"name": "PrefixsByUseCase",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/prefixesByUseCase/PERSON_TO_PERSON",
+							"protocol": "https",
+							"host": [
+								"oracle",
+								"int",
+								"stg-hub",
+								"libpss",
+								"com"
+							],
+							"path": [
+								"admin-api",
+								"prefixesByUseCase",
+								"PERSON_TO_PERSON"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'https://mfi-account-oracle.dev2.wynepayhub-pre.io/admin-api/prefixes'"
+					},
+					"response": []
+				},
+				{
+					"name": "AllUseCase",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecase",
+							"protocol": "https",
+							"host": [
+								"oracle",
+								"int",
+								"stg-hub",
+								"libpss",
+								"com"
+							],
+							"path": [
+								"admin-api",
+								"usecase"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'https://mfi-account-oracle.dev2.wynepayhub-pre.io/admin-api/prefixes'"
+					},
+					"response": [
+						{
+							"name": "AllUseCase",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecase",
+									"protocol": "https",
+									"host": [
+										"oracle",
+										"int",
+										"stg-hub",
+										"libpss",
+										"com"
+									],
+									"path": [
+										"admin-api",
+										"usecase"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "Text",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "content-length",
+									"value": "1670"
+								},
+								{
+									"key": "date",
+									"value": "Fri, 17 Oct 2025 08:19:00 GMT"
+								},
+								{
+									"key": "x-envoy-upstream-service-time",
+									"value": "5"
+								},
+								{
+									"key": "server",
+									"value": "istio-envoy"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"code\": \"P2P\",\n        \"name\": \"PERSON_TO_PERSON\",\n        \"description\": \"Person to Person transfer\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 2,\n        \"code\": \"P2B\",\n        \"name\": \"PERSON_TO_BUSINESS\",\n        \"description\": \"Payments from individual to business (e.g., merchant payment)\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 3,\n        \"code\": \"B2B\",\n        \"name\": \"BUSINESS_TO_BUSINESS\",\n        \"description\": \"Payments between two businesses\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 4,\n        \"code\": \"B2G\",\n        \"name\": \"BUSINESS_TO_GOVERNMENT\",\n        \"description\": \"Business paying to government (e.g., tax, license fees)\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 5,\n        \"code\": \"P2G\",\n        \"name\": \"PERSON_TO_GOVERNMENT\",\n        \"description\": \"Citizen paying to government (e.g., utility, tax, fees)\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 6,\n        \"code\": \"G2P\",\n        \"name\": \"GOVERNMENT_TO_PERSON\",\n        \"description\": \"Government disbursement (pensions, salaries, social payments)\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 7,\n        \"code\": \"B2P\",\n        \"name\": \"BUSINESS_TO_PERSON\",\n        \"description\": \"Salary, refunds, or other business-to-person payments\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    },\n    {\n        \"id\": 8,\n        \"code\": \"CRDREM\",\n        \"name\": \"CROSS_BORDER_REMITTANCE\",\n        \"description\": \"International remittance between countries (inbound or outbound)\",\n        \"status\": 1,\n        \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n        \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "AllUseCaseMapping",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecase/PERSON_TO_PERSON",
+							"protocol": "https",
+							"host": [
+								"oracle",
+								"int",
+								"stg-hub",
+								"libpss",
+								"com"
+							],
+							"path": [
+								"admin-api",
+								"usecase",
+								"PERSON_TO_PERSON"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'https://mfi-account-oracle.dev2.wynepayhub-pre.io/admin-api/prefixes'"
+					},
+					"response": [
+						{
+							"name": "AllUseCaseMapping",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecaseMapping",
+									"protocol": "https",
+									"host": [
+										"oracle",
+										"int",
+										"stg-hub",
+										"libpss",
+										"com"
+									],
+									"path": [
+										"admin-api",
+										"usecaseMapping"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "Text",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "content-length",
+									"value": "2350"
+								},
+								{
+									"key": "date",
+									"value": "Fri, 17 Oct 2025 08:21:08 GMT"
+								},
+								{
+									"key": "x-envoy-upstream-service-time",
+									"value": "5"
+								},
+								{
+									"key": "server",
+									"value": "istio-envoy"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"useCaseId\": 1,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 2,\n        \"useCaseId\": 1,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 3,\n        \"useCaseId\": 1,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 4,\n        \"useCaseId\": 1,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 5,\n        \"useCaseId\": 1,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 6,\n        \"useCaseId\": 1,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 7,\n        \"useCaseId\": 6,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 8,\n        \"useCaseId\": 6,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 9,\n        \"useCaseId\": 6,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 10,\n        \"useCaseId\": 6,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 11,\n        \"useCaseId\": 6,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 12,\n        \"useCaseId\": 6,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 13,\n        \"useCaseId\": 2,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 14,\n        \"useCaseId\": 2,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 15,\n        \"useCaseId\": 2,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 16,\n        \"useCaseId\": 2,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 17,\n        \"useCaseId\": 2,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 18,\n        \"useCaseId\": 2,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "UsecaseByName",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecase/PERSON_TO_PERSON",
+							"protocol": "https",
+							"host": [
+								"oracle",
+								"int",
+								"stg-hub",
+								"libpss",
+								"com"
+							],
+							"path": [
+								"admin-api",
+								"usecase",
+								"PERSON_TO_PERSON"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'https://mfi-account-oracle.dev2.wynepayhub-pre.io/admin-api/prefixes'"
+					},
+					"response": [
+						{
+							"name": "UsecaseByName",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecase/PERSON_TO_PERSON",
+									"protocol": "https",
+									"host": [
+										"oracle",
+										"int",
+										"stg-hub",
+										"libpss",
+										"com"
+									],
+									"path": [
+										"admin-api",
+										"usecase",
+										"PERSON_TO_PERSON"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "Text",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "content-length",
+									"value": "178"
+								},
+								{
+									"key": "date",
+									"value": "Fri, 17 Oct 2025 08:20:17 GMT"
+								},
+								{
+									"key": "x-envoy-upstream-service-time",
+									"value": "5"
+								},
+								{
+									"key": "server",
+									"value": "istio-envoy"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 1,\n    \"code\": \"P2P\",\n    \"name\": \"PERSON_TO_PERSON\",\n    \"description\": \"Person to Person transfer\",\n    \"status\": 1,\n    \"createdAt\": \"2025-10-16T09:32:49.000Z\",\n    \"updatedAt\": \"2025-10-16T09:32:49.000Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "UseCaseMappingByUseCaseName",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecaseMapping/PERSON_TO_PERSON",
+							"protocol": "https",
+							"host": [
+								"oracle",
+								"int",
+								"stg-hub",
+								"libpss",
+								"com"
+							],
+							"path": [
+								"admin-api",
+								"usecaseMapping",
+								"PERSON_TO_PERSON"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'https://mfi-account-oracle.dev2.wynepayhub-pre.io/admin-api/prefixes'"
+					},
+					"response": [
+						{
+							"name": "UseCaseMappingByUseCaseName",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://oracle.int.stg-hub.libpss.com/admin-api/usecaseMapping",
+									"protocol": "https",
+									"host": [
+										"oracle",
+										"int",
+										"stg-hub",
+										"libpss",
+										"com"
+									],
+									"path": [
+										"admin-api",
+										"usecaseMapping"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "Text",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "content-length",
+									"value": "2350"
+								},
+								{
+									"key": "date",
+									"value": "Fri, 17 Oct 2025 08:21:08 GMT"
+								},
+								{
+									"key": "x-envoy-upstream-service-time",
+									"value": "5"
+								},
+								{
+									"key": "server",
+									"value": "istio-envoy"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"id\": 1,\n        \"useCaseId\": 1,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 2,\n        \"useCaseId\": 1,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 3,\n        \"useCaseId\": 1,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 4,\n        \"useCaseId\": 1,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 5,\n        \"useCaseId\": 1,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 6,\n        \"useCaseId\": 1,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 7,\n        \"useCaseId\": 6,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 8,\n        \"useCaseId\": 6,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 9,\n        \"useCaseId\": 6,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 10,\n        \"useCaseId\": 6,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 11,\n        \"useCaseId\": 6,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 12,\n        \"useCaseId\": 6,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 13,\n        \"useCaseId\": 2,\n        \"fspId\": \"wallet1\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 14,\n        \"useCaseId\": 2,\n        \"fspId\": \"wallet2\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 15,\n        \"useCaseId\": 2,\n        \"fspId\": \"orange\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 16,\n        \"useCaseId\": 2,\n        \"fspId\": \"mtn\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 17,\n        \"useCaseId\": 2,\n        \"fspId\": \"payeefsp\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    },\n    {\n        \"id\": 18,\n        \"useCaseId\": 2,\n        \"fspId\": \"testwallet7\",\n        \"createdAt\": \"2025-10-16T11:23:17.000Z\",\n        \"updatedAt\": \"2025-10-16T11:23:17.000Z\",\n        \"status\": 1\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "http://localhost:50662/oracles",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Date",
+								"value": "'Tue, 10 Jun 2025 15:36:27 GMT'",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:59854/oracles/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "59854",
+							"path": [
+								"oracles",
+								"2"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'http://localhost:50662/oracles' \\\n--header 'date: Mon, 28 Apr 2025 07:38:53 GMT' \\\n--header 'content-type: application/vnd.interoperability.participants+json;version=1.1' \\\n--header 'accept: application/vnd.interoperability.participants+json;version=1.1'"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Settlement",
+			"item": [
+				{
+					"name": "Settlement",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": ""
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CloseWindow",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"state\": \"CLOSED\",\r\n  \"reason\": \"Close window via API\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3007/v2/settlementWindows/:id",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3007",
+							"path": [
+								"v2",
+								"settlementWindows",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "1230"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Settlement",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"settlementModel\": \"DEFERREDNET\",\r\n  \"reason\": \"Create settlement via API\",\r\n  \"settlementWindows\": [\r\n    {\r\n      \"id\": 1230\r\n    }\r\n  ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3007/v2/settlements",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3007",
+							"path": [
+								"v2",
+								"settlements"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Create Settlement OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settlementModel\": \"DEFERREDNET\",\r\n  \"reason\": \"Create settlement via API\",\r\n  \"settlementWindows\": [\r\n    {\r\n      \"id\": 69\r\n    }\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "883"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 08:31:19 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"settlementModel\": \"DEFERREDNET\",\n    \"state\": \"PENDING_SETTLEMENT\",\n    \"reason\": \"Create settlement via API\",\n    \"createdDate\": \"2025-06-03T08:31:19.000Z\",\n    \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						},
+						{
+							"name": "Create Settlement",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settlementModel\": \"DEFERREDNET\",\r\n  \"reason\": \"Create settlement via API\",\r\n  \"settlementWindows\": [\r\n    {\r\n      \"id\": 69\r\n    }\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "883"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 08:31:19 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"settlementModel\": \"DEFERREDNET\",\n    \"state\": \"PENDING_SETTLEMENT\",\n    \"reason\": \"Create settlement via API\",\n    \"createdDate\": \"2025-06-03T08:31:19.000Z\",\n    \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						},
+						{
+							"name": "Create Settlement",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settlementModel\": \"DEFERREDNET\",\r\n  \"reason\": \"Create settlement via API\",\r\n  \"settlementWindows\": [\r\n    {\r\n      \"id\": 69\r\n    }\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "883"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 08:31:19 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"settlementModel\": \"DEFERREDNET\",\n    \"state\": \"PENDING_SETTLEMENT\",\n    \"reason\": \"Create settlement via API\",\n    \"createdDate\": \"2025-06-03T08:31:19.000Z\",\n    \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"reason\": \"Create settlement via API\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "Update Settlement",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"participants\": [\r\n            {\r\n                \"id\": 2,\r\n                \"accounts\": [\r\n                    {\r\n                        \"id\": 5,\r\n                        \"state\": \"SETTLED\",\r\n                        \"reason\": \"Test via API\"\r\n                    }\r\n                ]\r\n            },\r\n            {\r\n                \"id\": 4,\r\n                \"accounts\": [\r\n                    {\r\n                        \"id\": 9,\r\n                        \"state\": \"SETTLED\",\r\n                        \"reason\": \"Test via API\"\r\n                    }\r\n                ]\r\n            }\r\n        ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3007/v2/settlements/547",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3007",
+							"path": [
+								"v2",
+								"settlements",
+								"547"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "PS_TRANSFERS_RECORDED",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"participants\": [\r\n        {\r\n            \"id\": 2,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 23,\r\n                    \"state\": \"PS_TRANSFERS_RECORDED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet2-001\"\r\n                }\r\n            ]\r\n        },\r\n        {\r\n            \"id\": 3,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 21,\r\n                    \"state\": \"PS_TRANSFERS_RECORDED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet1-001\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements/68",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements",
+										"68"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "937"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 09:05:15 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"state\": \"PS_TRANSFERS_RECORDED\",\n    \"createdDate\": \"2025-06-03 09:05:15.610\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PS_TRANSFERS_RECORDED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet2-001\",\n                    \"createdDate\": \"2025-06-03 09:05:15.610\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PS_TRANSFERS_RECORDED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet1-001\",\n                    \"createdDate\": \"2025-06-03 09:05:15.610\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						},
+						{
+							"name": "PS_TRANSFERS_RESERVED",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"participants\": [\r\n        {\r\n            \"id\": 2,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 23,\r\n                    \"state\": \"PS_TRANSFERS_RESERVED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet2-001\"\r\n                }\r\n            ]\r\n        },\r\n        {\r\n            \"id\": 3,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 21,\r\n                    \"state\": \"PS_TRANSFERS_RESERVED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet1-001\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements/68",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements",
+										"68"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "937"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 09:06:31 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"state\": \"PS_TRANSFERS_RESERVED\",\n    \"createdDate\": \"2025-06-03 09:06:31.201\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PS_TRANSFERS_RESERVED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet2-001\",\n                    \"createdDate\": \"2025-06-03 09:06:31.201\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PS_TRANSFERS_RESERVED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet1-001\",\n                    \"createdDate\": \"2025-06-03 09:06:31.201\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						},
+						{
+							"name": "PS_TRANSFERS_COMMITTED",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"participants\": [\r\n        {\r\n            \"id\": 2,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 23,\r\n                    \"state\": \"PS_TRANSFERS_COMMITTED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet2-001\"\r\n                }\r\n            ]\r\n        },\r\n        {\r\n            \"id\": 3,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 21,\r\n                    \"state\": \"PS_TRANSFERS_COMMITTED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet1-001\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements/68",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements",
+										"68"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "940"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 09:07:11 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"state\": \"PS_TRANSFERS_COMMITTED\",\n    \"createdDate\": \"2025-06-03 09:07:11.882\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"PENDING_SETTLEMENT\",\n            \"reason\": \"Create settlement via API\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T08:31:19.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"PENDING_SETTLEMENT\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T08:31:19.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"PS_TRANSFERS_COMMITTED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet2-001\",\n                    \"createdDate\": \"2025-06-03 09:07:11.882\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"PS_TRANSFERS_COMMITTED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet1-001\",\n                    \"createdDate\": \"2025-06-03 09:07:11.882\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						},
+						{
+							"name": "SETTLED",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"participants\": [\r\n        {\r\n            \"id\": 2,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 23,\r\n                    \"state\": \"SETTLED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet2-001\"\r\n                }\r\n            ]\r\n        },\r\n        {\r\n            \"id\": 3,\r\n            \"accounts\": [\r\n                {\r\n                    \"id\": 21,\r\n                    \"state\": \"SETTLED\",\r\n                    \"reason\": \"Create settlement via API\",\r\n                    \"externalReference\":\"ATA-wallet1-001\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3007/v2/settlements/68",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3007",
+									"path": [
+										"v2",
+										"settlements",
+										"68"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "content-type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "vary",
+									"value": "origin"
+								},
+								{
+									"key": "access-control-expose-headers",
+									"value": "WWW-Authenticate,Server-Authorization"
+								},
+								{
+									"key": "cache-control",
+									"value": "no-cache"
+								},
+								{
+									"key": "content-length",
+									"value": "888"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 03 Jun 2025 09:08:01 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": 68,\n    \"state\": \"SETTLED\",\n    \"createdDate\": \"2025-06-03 09:08:01.654\",\n    \"settlementWindows\": [\n        {\n            \"id\": 69,\n            \"state\": \"SETTLED\",\n            \"reason\": \"All settlement window content is SETTLED\",\n            \"createdDate\": \"2025-06-03T06:38:25.000Z\",\n            \"changedDate\": \"2025-06-03T09:08:01.000Z\",\n            \"content\": [\n                {\n                    \"id\": 104,\n                    \"state\": \"SETTLED\",\n                    \"ledgerAccountType\": \"POSITION\",\n                    \"currencyId\": \"THB\",\n                    \"createdDate\": \"2025-06-03T08:30:52.000Z\",\n                    \"changedDate\": \"2025-06-03T09:08:01.000Z\"\n                }\n            ]\n        }\n    ],\n    \"participants\": [\n        {\n            \"id\": 2,\n            \"accounts\": [\n                {\n                    \"id\": 23,\n                    \"state\": \"SETTLED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet2-001\",\n                    \"createdDate\": \"2025-06-03 09:08:01.654\",\n                    \"netSettlementAmount\": {\n                        \"amount\": 2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        },\n        {\n            \"id\": 3,\n            \"accounts\": [\n                {\n                    \"id\": 21,\n                    \"state\": \"SETTLED\",\n                    \"reason\": \"Create settlement via API\",\n                    \"externalReference\": \"ATA-wallet1-001\",\n                    \"createdDate\": \"2025-06-03 09:08:01.654\",\n                    \"netSettlementAmount\": {\n                        \"amount\": -2740.61,\n                        \"currency\": \"THB\"\n                    }\n                }\n            ]\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "Update Settlement By Participant",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"accounts\": [\r\n        {\r\n            \"id\": 23,\r\n            \"reason\": \"test via API\",\r\n            \"state\": \"SETTLED\",\r\n            \"externalReference\": \"myo-wallet2-abc123\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3007/v2/settlements/68/participants/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3007",
+							"path": [
+								"v2",
+								"settlements",
+								"68",
+								"participants",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Settle by Participant Account ID",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"state\": \"PS_TRANSFERS_RESERVED\",\r\n  \"reason\": \"test via API\",\r\n  \"externalReference\": \"external-reference-abc123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:62090/v2/settlements/5/participants/2/accounts/23",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "62090",
+							"path": [
+								"v2",
+								"settlements",
+								"5",
+								"participants",
+								"2",
+								"accounts",
+								"23"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get participant Balance",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": ""
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "MCM",
+			"item": [
+				{
+					"name": "dfsps",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:58652/api/dfsps/moovmoney/enrollments/outbound",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "58652",
+							"path": [
+								"api",
+								"dfsps",
+								"moovmoney",
+								"enrollments",
+								"outbound"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "GetParties",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": ""
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://moja-account-lookup-service/parties/MSISDN/27713803912/30",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "date",
+						"value": "Mon, 28 Apr 2025 07:38:53 GMT"
+					},
+					{
+						"key": "fspiop-source",
+						"value": "payeefsp"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.TTK_BEARER_TOKEN}"
+					},
+					{
+						"key": "content-type",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:4303/parties/MSISDN/1004315000",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4303",
+					"path": [
+						"parties",
+						"MSISDN",
+						"1004315000"
+					]
+				},
+				"description": "Generated from cURL: curl 'http://moja-account-lookup-service/parties/MSISDN/27713803912/30' -H 'accept: application/vnd.interoperability.parties+json;version=2.0' -H 'date: Mon, 28 Apr 2025 07:38:53 GMT' -H 'fspiop-source: testingtoolkitdfsp' -H 'authorization: {$inputs.TTK_BEARER_TOKEN}' -H 'content-type: application/vnd.interoperability.parties+json;version=2.0' -H 'traceparent: 00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01' -H 'user-agent: axios/1.8.4' -H 'accept-encoding: gzip, compress, deflate, br' --compressed"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Parties to SDK Outbound",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "date",
+						"value": "Mon, 28 Apr 2025 07:38:53 GMT"
+					},
+					{
+						"key": "fspiop-source",
+						"value": "testingtoolkitdfsp"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.TTK_BEARER_TOKEN}"
+					},
+					{
+						"key": "content-type",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:4001/parties/MSISDN/27713803912",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4001",
+					"path": [
+						"parties",
+						"MSISDN",
+						"27713803912"
+					]
+				},
+				"description": "Generated from cURL: curl 'http://moja-account-lookup-service/parties/MSISDN/27713803912/30' -H 'accept: application/vnd.interoperability.parties+json;version=2.0' -H 'date: Mon, 28 Apr 2025 07:38:53 GMT' -H 'fspiop-source: testingtoolkitdfsp' -H 'authorization: {$inputs.TTK_BEARER_TOKEN}' -H 'content-type: application/vnd.interoperability.parties+json;version=2.0' -H 'traceparent: 00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01' -H 'user-agent: axios/1.8.4' -H 'accept-encoding: gzip, compress, deflate, br' --compressed"
+			},
+			"response": []
+		},
+		{
+			"name": "GET Parties to SDK Inbound",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "date",
+						"value": "Mon, 28 Apr 2025 07:38:53 GMT"
+					},
+					{
+						"key": "fspiop-source",
+						"value": "testingtoolkitdfsp"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.TTK_BEARER_TOKEN}"
+					},
+					{
+						"key": "content-type",
+						"value": "application/vnd.interoperability.parties+json;version=2.0"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"url": {
+					"raw": "http://moja-account-lookup-service/parties/MSISDN/27713803912/30",
+					"protocol": "http",
+					"host": [
+						"moja-account-lookup-service"
+					],
+					"path": [
+						"parties",
+						"MSISDN",
+						"27713803912",
+						"30"
+					]
+				},
+				"description": "Generated from cURL: curl 'http://moja-account-lookup-service/parties/MSISDN/27713803912/30' -H 'accept: application/vnd.interoperability.parties+json;version=2.0' -H 'date: Mon, 28 Apr 2025 07:38:53 GMT' -H 'fspiop-source: testingtoolkitdfsp' -H 'authorization: {$inputs.TTK_BEARER_TOKEN}' -H 'content-type: application/vnd.interoperability.parties+json;version=2.0' -H 'traceparent: 00-89e9cc1a18a4f71da8fbcef3f157b2a7-0000000100000002-01' -H 'user-agent: axios/1.8.4' -H 'accept-encoding: gzip, compress, deflate, br' --compressed"
+			},
+			"response": []
+		},
+		{
+			"name": "Post quotes to SDK",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/vnd.interoperability.quotes+json;version=2.0"
+					},
+					{
+						"key": "content-type",
+						"value": "application/vnd.interoperability.quotes+json;version=2.0"
+					},
+					{
+						"key": "date",
+						"value": "Sun, 4 May 2025 07:38:33 GMT"
+					},
+					{
+						"key": "fspiop-source",
+						"value": "payerfsp"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.TTK_BEARER_TOKEN}"
+					},
+					{
+						"key": "fspiop-destination",
+						"value": "payeefsp"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-3f82a5aa9254fed1a944375ce318d92f-0000000000000003-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"quoteId\": \"03ee208b-47bb-4396-9594-5202d0dd6e1f\",\r\n    \"transactionId\": \"571d82bf-262c-4367-a02c-e322ce4b0c44\",\r\n    \"payer\": {\r\n      \"partyIdInfo\": {\r\n        \"partyIdType\": \"MSISDN\",\r\n        \"partyIdentifier\": \"44123456789\",\r\n        \"fspId\": \"payerfsp\"\r\n      },\r\n      \"personalInfo\": {\r\n        \"complexName\": {\r\n          \"firstName\": \"Firstname-Test\",\r\n          \"lastName\": \"Lastname-Test\"\r\n        },\r\n        \"dateOfBirth\": \"1984-01-01\"\r\n      }\r\n    },\r\n    \"payee\": {\r\n      \"partyIdInfo\": {\r\n        \"partyIdType\": \"MSISDN\",\r\n        \"partyIdentifier\": \"27713803912\",\r\n        \"fspId\": \"payeefsp\"\r\n      }\r\n    },\r\n    \"amountType\": \"SEND\",\r\n    \"amount\": {\r\n      \"amount\": \"100\",\r\n      \"currency\": \"EUR\"\r\n    },\r\n    \"transactionType\": {\r\n      \"scenario\": \"TRANSFER\",\r\n      \"initiator\": \"PAYER\",\r\n      \"initiatorType\": \"CONSUMER\"\r\n    },\r\n    \"note\": \"test\"\r\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4001/quotes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4001",
+					"path": [
+						"quotes"
+					]
+				},
+				"description": "Generated from cURL: curl 'http://moja-quoting-service/quotes' -H 'accept: application/vnd.interoperability.quotes+json;version=2.0' -H 'content-type: application/vnd.interoperability.quotes+json;version=2.0' -H 'date: Mon, 28 Apr 2025 07:38:33 GMT' -H 'fspiop-source: testingtoolkitdfsp' -H 'authorization: {$inputs.TTK_BEARER_TOKEN}' -H 'fspiop-destination: payeefsp' -H 'traceparent: 00-3f82a5aa9254fed1a944375ce318d92f-0000000000000003-01' -H 'user-agent: axios/1.8.4' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"quoteId\":\"01JSXNAPC9P1V3DQ9E8QTW1ES9\",\"transactionId\":\"01JSXNAPC9P1V3DQ9E8QTW1ESA\",\"transactionRequestId\":\"01JSXNAPC9P1V3DQ9E8QTW1ESB\",\"payer\":{\"partyIdInfo\":{\"partyIdType\":\"MSISDN\",\"partyIdentifier\":\"44123456789\",\"fspId\":\"testingtoolkitdfsp\"},\"personalInfo\":{\"complexName\":{\"firstName\":\"Firstname-Test\",\"lastName\":\"Lastname-Test\"},\"dateOfBirth\":\"1984-01-01\"}},\"payee\":{\"partyIdInfo\":{\"partyIdType\":\"MSISDN\",\"partyIdentifier\":\"27713803912\",\"fspId\":\"payeefsp\"}},\"amountType\":\"RECEIVE\",\"amount\":{\"amount\":\"100\",\"currency\":\"EUR\"},\"transactionType\":{\"scenario\":\"TRANSFER\",\"initiator\":\"PAYER\",\"initiatorType\":\"CONSUMER\"},\"note\":\"test\"}' --compressed"
+			},
+			"response": []
+		},
+		{
+			"name": "Register Msisdn to Simulator",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "fspiop-source",
+						"value": "payeefsp"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.PAYEE_BEARER_TOKEN}"
+					},
+					{
+						"key": "content-type",
+						"value": "application/json"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-8ee140e316a7566ef1b2229aa446b0e7-0000000500000001-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"displayName\": \"Testfsp3 Party\",\r\n    \"firstName\": \"First\",\r\n    \"middleName\": \"Second\",\r\n    \"lastName\": \"Last\",\r\n    \"dateOfBirth\": \"1989-11-20\",\r\n    \"idType\": \"MSISDN\",\r\n    \"idValue\": \"095174216\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:49634/repository/parties",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "49634",
+					"path": [
+						"repository",
+						"parties"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://moja-ml-api-adapter-service/transfers",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "accept",
+						"value": "application/vnd.interoperability.transfers+json;version=2.0"
+					},
+					{
+						"key": "content-type",
+						"value": "application/vnd.interoperability.transfers+json;version=2.0"
+					},
+					{
+						"key": "date",
+						"value": "Wed, 07 May 2025 07:38:33 GMT"
+					},
+					{
+						"key": "fspiop-source",
+						"value": "testfsp1"
+					},
+					{
+						"key": "authorization",
+						"value": "{$inputs.TTK_BEARER_TOKEN}"
+					},
+					{
+						"key": "traceparent",
+						"value": "00-3c96ed0be2f605ba2ce018fb5f86d99c-0000000000000004-01"
+					},
+					{
+						"key": "user-agent",
+						"value": "axios/1.8.4"
+					},
+					{
+						"key": "accept-encoding",
+						"value": "gzip, compress, deflate, br"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"amount\":{\"amount\":\"100\",\"currency\":\"EUR\"},\"condition\":\"jbhD_CUZM7a9W_Flgfqz4iwws3hDqGykc5-tqRprYH4\",\"expiration\":\"2025-04-28T07:39:33.311Z\",\"ilpPacket\":\"AYIDNAAAAAAAACcQHWcucGF5ZWVmc3AubXNpc2RuLjI3NzEzODAzOTEyggMKZXlKeGRXOTBaVWxrSWpvaU1ERktVMWhPUVZCRE9WQXhWak5FVVRsRk9GRlVWekZGVXpraUxDSjBjbUZ1YzJGamRHbHZia2xrSWpvaU1ERktVMWhPUVZCRE9WQXhWak5FVVRsRk9GRlVWekZGVTBFaUxDSjBjbUZ1YzJGamRHbHZibFI1Y0dVaU9uc2ljMk5sYm1GeWFXOGlPaUpVVWtGT1UwWkZVaUlzSW1sdWFYUnBZWFJ2Y2lJNklsQkJXVVZTSWl3aWFXNXBkR2xoZEc5eVZIbHdaU0k2SWtOUFRsTlZUVVZTSW4wc0luQmhlV1ZsSWpwN0luQmhjblI1U1dSSmJtWnZJanA3SW5CaGNuUjVTV1JVZVhCbElqb2lUVk5KVTBST0lpd2ljR0Z5ZEhsSlpHVnVkR2xtYVdWeUlqb2lNamMzTVRNNE1ETTVNVElpTENKbWMzQkpaQ0k2SW5CaGVXVmxabk53SW4xOUxDSndZWGxsY2lJNmV5SndZWEowZVVsa1NXNW1ieUk2ZXlKd1lYSjBlVWxrVkhsd1pTSTZJazFUU1ZORVRpSXNJbkJoY25SNVNXUmxiblJwWm1sbGNpSTZJalEwTVRJek5EVTJOemc1SWl3aVpuTndTV1FpT2lKMFpYTjBhVzVuZEc5dmJHdHBkR1JtYzNBaWZTd2ljR1Z5YzI5dVlXeEpibVp2SWpwN0ltTnZiWEJzWlhoT1lXMWxJanA3SW1acGNuTjBUbUZ0WlNJNklrWnBjbk4wYm1GdFpTMVVaWE4wSWl3aWJHRnpkRTVoYldVaU9pSk1ZWE4wYm1GdFpTMVVaWE4wSW4wc0ltUmhkR1ZQWmtKcGNuUm9Jam9pTVRrNE5DMHdNUzB3TVNKOWZTd2laWGh3YVhKaGRHbHZiaUk2SWpJd01qVXRNRFF0TWpoVU1EYzZNems2TXpNdU16RXhXaUlzSW1GdGIzVnVkQ0k2ZXlKaGJXOTFiblFpT2lJeE1EQWlMQ0pqZFhKeVpXNWplU0k2SWtWVlVpSjlmUQA\",\"payeeFsp\":\"payeefsp\",\"payerFsp\":\"testingtoolkitdfsp\",\"transferId\":\"01JSXNAPC9P1V3DQ9E8QTW1ESA\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:59479/transfers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "59479",
+					"path": [
+						"transfers"
+					]
+				},
+				"description": "Generated from cURL: curl 'http://moja-ml-api-adapter-service/transfers' -H 'accept: application/vnd.interoperability.transfers+json;version=2.0' -H 'content-type: application/vnd.interoperability.transfers+json;version=2.0' -H 'date: Mon, 28 Apr 2025 07:38:33 GMT' -H 'fspiop-source: testingtoolkitdfsp' -H 'authorization: {$inputs.TTK_BEARER_TOKEN}' -H 'traceparent: 00-3c96ed0be2f605ba2ce018fb5f86d99c-0000000000000004-01' -H 'user-agent: axios/1.8.4' -H 'accept-encoding: gzip, compress, deflate, br' --data-binary '{\"transferId\":\"01JSXNAPC9P1V3DQ9E8QTW1ESA\",\"payerFsp\":\"testingtoolkitdfsp\",\"payeeFsp\":\"payeefsp\",\"amount\":{\"amount\":\"100\",\"currency\":\"EUR\"},\"expiration\":\"2025-04-28T07:39:33.311Z\",\"ilpPacket\":\"AYIDNAAAAAAAACcQHWcucGF5ZWVmc3AubXNpc2RuLjI3NzEzODAzOTEyggMKZXlKeGRXOTBaVWxrSWpvaU1ERktVMWhPUVZCRE9WQXhWak5FVVRsRk9GRlVWekZGVXpraUxDSjBjbUZ1YzJGamRHbHZia2xrSWpvaU1ERktVMWhPUVZCRE9WQXhWak5FVVRsRk9GRlVWekZGVTBFaUxDSjBjbUZ1YzJGamRHbHZibFI1Y0dVaU9uc2ljMk5sYm1GeWFXOGlPaUpVVWtGT1UwWkZVaUlzSW1sdWFYUnBZWFJ2Y2lJNklsQkJXVVZTSWl3aWFXNXBkR2xoZEc5eVZIbHdaU0k2SWtOUFRsTlZUVVZTSW4wc0luQmhlV1ZsSWpwN0luQmhjblI1U1dSSmJtWnZJanA3SW5CaGNuUjVTV1JVZVhCbElqb2lUVk5KVTBST0lpd2ljR0Z5ZEhsSlpHVnVkR2xtYVdWeUlqb2lNamMzTVRNNE1ETTVNVElpTENKbWMzQkpaQ0k2SW5CaGVXVmxabk53SW4xOUxDSndZWGxsY2lJNmV5SndZWEowZVVsa1NXNW1ieUk2ZXlKd1lYSjBlVWxrVkhsd1pTSTZJazFUU1ZORVRpSXNJbkJoY25SNVNXUmxiblJwWm1sbGNpSTZJalEwTVRJek5EVTJOemc1SWl3aVpuTndTV1FpT2lKMFpYTjBhVzVuZEc5dmJHdHBkR1JtYzNBaWZTd2ljR1Z5YzI5dVlXeEpibVp2SWpwN0ltTnZiWEJzWlhoT1lXMWxJanA3SW1acGNuTjBUbUZ0WlNJNklrWnBjbk4wYm1GdFpTMVVaWE4wSWl3aWJHRnpkRTVoYldVaU9pSk1ZWE4wYm1GdFpTMVVaWE4wSW4wc0ltUmhkR1ZQWmtKcGNuUm9Jam9pTVRrNE5DMHdNUzB3TVNKOWZTd2laWGh3YVhKaGRHbHZiaUk2SWpJd01qVXRNRFF0TWpoVU1EYzZNems2TXpNdU16RXhXaUlzSW1GdGIzVnVkQ0k2ZXlKaGJXOTFiblFpT2lJeE1EQWlMQ0pqZFhKeVpXNWplU0k2SWtWVlVpSjlmUQA\",\"condition\":\"jbhD_CUZM7a9W_Flgfqz4iwws3hDqGykc5-tqRprYH4\"}' --compressed"
+			},
+			"response": []
+		},
+		{
+			"name": "MCM-SERVER",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICItWTNrVm1xeDhWdlI1aTRHamNuMmxzcG9SakdCZ2N6N1kwZmVmWFV2Z0ljIn0.eyJleHAiOjE3NDcwMzE3NjYsImlhdCI6MTc0NzAzMTQ2NiwianRpIjoiMTI2YjlhZWYtMmYyYS00MTQ4LWI3NTYtYWE4OTJiNTRkZjM3IiwiaXNzIjoiaHR0cHM6Ly9rZXljbG9hay5odWIuY2N2Lnd5bmVwYXlodWItcHJlLmlvL3JlYWxtcy9kZnNwcyIsInN1YiI6IjE4ZTcxMjg2LTcxZGEtNDMzNS04MGJiLWY1ZmU0OTRiYzIwOCIsInR5cCI6IkJlYXJlciIsImF6cCI6ImRmc3Atand0IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIvKiJdLCJzY29wZSI6ImVtYWlsIHByb2ZpbGUiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImNsaWVudEhvc3QiOiIxMC4xLjE3NS4yMDEiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJzZXJ2aWNlLWFjY291bnQtZGZzcC1qd3QiLCJjbGllbnRBZGRyZXNzIjoiMTAuMS4xNzUuMjAxIiwiY2xpZW50X2lkIjoiZGZzcC1qd3QifQ.BrbM0-Gb9Lv8M88WbcnMfVFY17KBOsxMMi3BMaWVU-zDj05VRfLx8cl84tnl4EDM3ln34NEJxL73P53rs_bq7KPyt60H_zEcTH0zDjD9h1CAybCheAmtbgcA8prvP8WatzK8Z8gdu0Rn7LSezLAMDgAqsWXvCm5ASG0uKXmje5d_TWLn-I-A0KSvpecRWuznSfUX5e5InnMFMx8DxFMAI0DQ9pPN1R3fC-axQLBuieicfiJtU_5JolJmziRdqAPnQrlNeEbc6EyZIX-oBt4mjlToWzxPCft_baSfMLj-htxGy4v4jIwgslK47aknc34Unv8bjQ_l4vRlOTtB311LaA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:63435/pm4mlapi/dfsps/wallet1/enrollments/outbound",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "63435",
+					"path": [
+						"pm4mlapi",
+						"dfsps",
+						"wallet1",
+						"enrollments",
+						"outbound"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://$SIMULATOR_IP:3003/scenarios",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n    {\n        \"name\": \"scenario1\",\n        \"operation\": \"postTransfers\",\n        \"body\": {\n            \"from\": {\n                \"displayName\": \"James Bush\",\n                \"idType\": \"MSISDN\",\n                \"idValue\": \"091234567\"\n            },\n            \"to\": {\n                \"idType\": \"MSISDN\",\n                \"idValue\": \"91234567\",\n                \"fspId\": \"payeefsp\"\n            },\n            \"amountType\": \"SEND\",\n            \"currency\": \"USD\",\n            \"amount\": \"100\",\n            \"transactionType\": \"TRANSFER\",\n            \"note\": \"test payment\",\n            \"homeTransactionId\": \"123ABC\"\n        }\n    }\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:58998/scenarios",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "58998",
+					"path": [
+						"scenarios"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST \\\n  \"http://$SIMULATOR_IP:3003/scenarios\" \\\n  -H 'Content-Type: application/json' \\\n  -d '[\n    {\n        \"name\": \"scenario1\",\n        \"operation\": \"postTransfers\",\n        \"body\": {\n            \"from\": {\n                \"displayName\": \"James Bush\",\n                \"idType\": \"MSISDN\",\n                \"idValue\": \"44123456789\"\n            },\n            \"to\": {\n                \"idType\": \"MSISDN\",\n                \"idValue\": \"44987654321\"\n            },\n            \"amountType\": \"SEND\",\n            \"currency\": \"USD\",\n            \"amount\": \"100\",\n            \"transactionType\": \"TRANSFER\",\n            \"note\": \"test payment\",\n            \"homeTransactionId\": \"123ABC\"\n        }\n    },\n    {\n        \"name\": \"scenario2\",\n        \"operation\": \"putTransfers\",\n        \"params\": {\n            \"transferId\": \"{{scenario1.result.transferId}}\"\n        },\n        \"body\": {\n            \"acceptQuote\": true\n        }\n    }\n]'"
+			},
+			"response": []
+		},
+		{
+			"name": "MTN_account_validation",
+			"protocolProfileBehavior": {
+				"strictSSL": true
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "Newpassword@597",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "Introp_u.sp",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml;"
+					},
+					{
+						"key": "Authorization",
+						"value": "••••••"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<ns2:validateaccountholderrequest xmlns:ns2=\"http://www.ericsson.com/em/emm/serviceprovider/v1_0/backend\">\n    <accountholderid>ID:231886501416/MSISDN</accountholderid>\n</ns2:validateaccountholderrequest>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://ecw.mtn.com.lr:8045/interop/validateaccountholder",
+					"protocol": "https",
+					"host": [
+						"ecw",
+						"mtn",
+						"com",
+						"lr"
+					],
+					"port": "8045",
+					"path": [
+						"interop",
+						"validateaccountholder"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://172.21.55.89:8045/interop/validateaccountholder' \\\n--header 'Content-Type: text/xml;' \\\n--header 'Authorization: ••••••' \\\n--data '<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\n                  xmlns:ns2=\"http://www.ericsson.com/em/emm/serviceprovider/v1_0/backend\">\n    <soapenv:Header/>\n    <soapenv:Body>\n        <ns2:validateaccountholderrequest>\n            <accountholderid>ID:2317777777/MSISDN</accountholderid>\n        </ns2:validateaccountholderrequest>\n    </soapenv:Body>\n</soapenv:Envelope>'"
+			},
+			"response": []
+		},
+		{
+			"name": "getInfo",
+			"protocolProfileBehavior": {
+				"strictSSL": false
+			},
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "Newpassword@597",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "Introp_u.sp",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml;"
+					},
+					{
+						"key": "Authorization",
+						"value": "••••••"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<ns0:getaccountholderpersonalinformationrequest\nxmlns:ns0=\"http://www.ericsson.com/em/emm/provisioning/v1_2\">\n<identity>ID:231670962296/MSISDN</identity>\n</ns0:getaccountholderpersonalinformationrequest>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://172.21.55.89:8045/getaccountholderpersonalinformation",
+					"protocol": "https",
+					"host": [
+						"172",
+						"21",
+						"55",
+						"89"
+					],
+					"port": "8045",
+					"path": [
+						"getaccountholderpersonalinformation"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://172.21.55.89:8045/interop/validateaccountholder' \\\n--header 'Content-Type: text/xml;' \\\n--header 'Authorization: ••••••' \\\n--data '<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\n                  xmlns:ns2=\"http://www.ericsson.com/em/emm/serviceprovider/v1_0/backend\">\n    <soapenv:Header/>\n    <soapenv:Body>\n        <ns2:validateaccountholderrequest>\n            <accountholderid>ID:2317777777/MSISDN</accountholderid>\n        </ns2:validateaccountholderrequest>\n    </soapenv:Body>\n</soapenv:Envelope>'"
+			},
+			"response": []
+		},
+		{
+			"name": "MTN_account_validation Copy",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "Newpassword@597",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "Introp_u.sp",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "text/xml;"
+					},
+					{
+						"key": "Authorization",
+						"value": "••••••"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\n                  xmlns:ns2=\"http://www.ericsson.com/em/emm/serviceprovider/v1_0/backend\">\n    <soapenv:Header/>\n    <soapenv:Body>\n        <ns2:validateaccountholderrequest>\n            <accountholderid>ID:2317777777/MSISDN</accountholderid>\n        </ns2:validateaccountholderrequest>\n    </soapenv:Body>\n</soapenv:Envelope>",
+					"options": {
+						"raw": {
+							"language": "xml"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://172.21.55.89:8045/interop/validateaccountholder",
+					"protocol": "https",
+					"host": [
+						"172",
+						"21",
+						"55",
+						"89"
+					],
+					"port": "8045",
+					"path": [
+						"interop",
+						"validateaccountholder"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://172.21.55.89:8045/interop/validateaccountholder' \\\n--header 'Content-Type: text/xml;' \\\n--header 'Authorization: ••••••' \\\n--data '<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\"\n                  xmlns:ns2=\"http://www.ericsson.com/em/emm/serviceprovider/v1_0/backend\">\n    <soapenv:Header/>\n    <soapenv:Body>\n        <ns2:validateaccountholderrequest>\n            <accountholderid>ID:2317777777/MSISDN</accountholderid>\n        </ns2:validateaccountholderrequest>\n    </soapenv:Body>\n</soapenv:Envelope>'"
+			},
+			"response": []
+		}
+	]
+}

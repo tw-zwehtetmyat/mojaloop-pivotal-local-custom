@@ -1,0 +1,51 @@
+services:
+  wallet1-demowallet:
+    image: neomonicon/demowallet:local
+    container_name: wallet1-demowallet
+    restart: on-failure
+    ports:
+      - "8081:8081"
+    networks:
+      - mojaloop-net
+    environment:
+      DATASOURCE_URL: "jdbc:mysql://mysql:3306/wallet1"
+      DATASOURCE_USERNAME: "root"
+      DATASOURCE_PASSWORD: "zwe123456"
+      DEMOWALLET_PORT_NO: 8081
+      IS_PREFIX: "false"
+      FEE_PERCENTAGE: "0.01"
+      PRIVATE_KEY: "test_private_key"
+      MOJALOOP_API_URL: "http://localhost"
+      MOJALOOP_CC_VNOW_API_URL: "http://localhost"
+      PREFIX_ORACLE_URL: "http://localhost"
+      MOJALOOP_THITSACONNECT_API_URL: "http://localhost"
+      THITSANET_API_URL: "http://localhost"
+      THITSAX_WAVE_API_URL: "http://localhost"
+
+  wallet2-demowallet:
+    image: neomonicon/demowallet:local
+    container_name: wallet2-demowallet
+    restart: on-failure
+    ports:
+      - "8082:8081"
+    networks:
+      - mojaloop-net
+    environment:
+      DATASOURCE_URL: "jdbc:mysql://mysql:3306/wallet2"
+      DATASOURCE_USERNAME: "root"
+      DATASOURCE_PASSWORD: "zwe123456"
+      DEMOWALLET_PORT_NO: 8081
+      IS_PREFIX: "false"
+      FEE_PERCENTAGE: "0.01"
+      PRIVATE_KEY: "test_private_key"
+      MOJALOOP_API_URL: "http://localhost"
+      MOJALOOP_CC_VNOW_API_URL: "http://localhost"
+      PREFIX_ORACLE_URL: "http://localhost"
+      MOJALOOP_THITSACONNECT_API_URL: "http://localhost"
+      THITSANET_API_URL: "http://localhost"
+      THITSAX_WAVE_API_URL: "http://localhost"
+
+networks:
+  mojaloop-net:
+    external: true
+    name: mojaloop-net
